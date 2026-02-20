@@ -1,0 +1,55 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(234, 255, 255);
+    margin: 0;
+    padding: 0;
+    color: rgb(3, 23, 48);
+    text-align: center;
+    display: flex;
+    flex-direction:column;
+    justify-content: space-between;
+    height: 200vh;
+}
+header{
+    background-color:rgb(110, 172, 197);
+    color:  rgb(234, 255, 255);
+    text-align: center;
+    padding: 20px;
+}
+section{
+    margin: 20px;
+    padding: 15px;
+    background-color: rgb(195, 238, 255);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgb(56, 111, 133);
+}
+
+ul{
+    list-style-type:none;
+    padding: 5;
+}
+ul li{
+    margin: 5px 0;
+    padding: 3px;
+    border-radius: 13px;
+}
+footer{
+    background-color:  rgb(110, 172, 197);
+    color: rgb(230, 240, 245);
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    bottom: 0;
+}
+input,button{
+    padding: 5px;
+    margin: 2px 0;
+    border-radius: 10px;
+    border: none;
+}
+a{
+    color: rgb(182, 245, 245);
+}
+a:hover{
+    text-decoration: underline;
+}
